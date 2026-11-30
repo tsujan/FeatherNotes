@@ -117,7 +117,7 @@
     <message>
         <location filename="../../fn.ui" line="219"/>
         <source>&amp;File</source>
-        <translation>&amp;Fails</translation>
+        <translation>&amp;Datne</translation>
     </message>
     <message>
         <location filename="../../fn.ui" line="223"/>
@@ -230,7 +230,7 @@
     <message>
         <location filename="../../fn.ui" line="545"/>
         <source>Open a file</source>
-        <translation>Atvērt failu</translation>
+        <translation>Atvērt datni</translation>
     </message>
     <message>
         <location filename="../../fn.ui" line="548"/>
@@ -1065,7 +1065,7 @@
     <message>
         <location filename="../../fn.cpp" line="1497"/>
         <source>Open file...</source>
-        <translation>Atvērt failu...</translation>
+        <translation>Atvērt datni...</translation>
     </message>
     <message>
         <location filename="../../fn.cpp" line="1674"/>
@@ -1100,7 +1100,7 @@
         <location filename="../../fn.cpp" line="4621"/>
         <location filename="../../fn.cpp" line="4892"/>
         <source>All Files</source>
-        <translation>Visi faili</translation>
+        <translation>Visas datnes</translation>
     </message>
     <message>
         <location filename="../../fn.cpp" line="2850"/>
@@ -1140,7 +1140,7 @@
         <location filename="../../fn.cpp" line="4621"/>
         <location filename="../../fn.cpp" line="4892"/>
         <source>Image Files</source>
-        <translation>Attēlu faili</translation>
+        <translation>Attēlu datnes</translation>
     </message>
     <message>
         <location filename="../../fn.cpp" line="3203"/>
@@ -1199,7 +1199,7 @@
     <message>
         <location filename="../../fn.cpp" line="6141"/>
         <source>HTML Files</source>
-        <translation>HTML faili</translation>
+        <translation>HTML datnes</translation>
     </message>
     <message>
         <location filename="../../fn.cpp" line="3030"/>
@@ -1229,8 +1229,8 @@
         <location filename="../../fn.cpp" line="653"/>
         <source>System tray is not available.
 Please disable tray in Preferences.</source>
-        <translation>Sistēmas tekne nav pieejama.
-Lūdzu, iestatījumos atspējojiet tekni.</translation>
+        <translation>Sistēmas ikonu josla nav pieejama.
+Lūdzu, iestatījumos atspējojiet ikonu joslu.</translation>
     </message>
     <message>
         <location filename="../../fn.cpp" line="979"/>
@@ -1422,7 +1422,7 @@ Lūdzu, iestatījumos atspējojiet tekni.</translation>
     <message>
         <location filename="../../fn.cpp" line="5894"/>
         <source>Output file:</source>
-        <translation>Izvades fails:</translation>
+        <translation>Izvades datne:</translation>
     </message>
     <message>
         <location filename="../../fn.cpp" line="5913"/>
@@ -1439,7 +1439,7 @@ Lūdzu, iestatījumos atspējojiet tekni.</translation>
         <source>The file already exists.
 Do you want to replace it?
 </source>
-        <translation>Fails jau pastāv.
+        <translation>Datne jau pastāv.
 Vai vēlaties to aizstāt?
 </translation>
     </message>
@@ -1526,7 +1526,7 @@ Vai vēlaties to aizstāt?
     <message>
         <location filename="../../fn.cpp" line="6676"/>
         <source>The Hunspell dictionary is not accompanied by an affix file.</source>
-        <translation>Hunspell vārdnīcai nav pievienota piedēkļu (affix) faila.</translation>
+        <translation>Hunspell vārdnīcai nav pievienota piedēkļu (affix) datnes.</translation>
     </message>
     <message>
         <location filename="../../fn.cpp" line="6694"/>
@@ -1640,16 +1640,16 @@ If checked, the titlebar close button iconifies
 the window to the systray instead of quitting.
 
 Needs restarting of FeatherNotes to take effect.</source>
-        <translation>Nosaka, vai izmantot sistēmas teknes ikonu.
+        <translation>Nosaka, vai izmantot sistēmas ikonu joslas ikonu.
 Ja atzīmēts, virsraksta joslas aizvēršanas poga
-minimizē logu sistēmas teknē, nevis iziet.
+minimizē logu sistēmas ikonu joslā, nevis iziet.
 
 Lai stātos spēkā, jāpārstartē FeatherNotes.</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="131"/>
         <source>Add to s&amp;ystray</source>
-        <translation>Pievienot sistēmas t&amp;eknei</translation>
+        <translation>Pievienot sistēmas i&amp;konu joslai</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="156"/>
@@ -1661,7 +1661,7 @@ opciju --tray.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="160"/>
         <source>Start i&amp;conified to tray</source>
-        <translation>Palaist minimizētu &amp;teknē</translation>
+        <translation>Palaist minimizētu &amp;ikonu joslā</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="169"/>
@@ -1798,7 +1798,7 @@ ja saglabāt nav iespējams.</translation>
 and should be alongside an affix file with the same
 name but ending with &quot;.aff&quot;.</source>
         <translation>Hunspell vārdnīcas nosaukums beidzas ar „.dic”,
-tai blakus jābūt piedēkļu failam ar tādu pašu
+tai blakus jābūt piedēkļu datnei ar tādu pašu
 nosaukumu, kas beidzas ar „.aff”.</translation>
     </message>
     <message>
@@ -1815,22 +1815,22 @@ nosaukumu, kas beidzas ar „.aff”.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="443"/>
         <source>Files</source>
-        <translation>Faili</translation>
+        <translation>Datnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="452"/>
         <source>Start with the last opened file</source>
-        <translation>Sākt ar pēdējo atvērto failu</translation>
+        <translation>Sākt ar pēdējo atvērto datni</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="464"/>
         <source>Number of recent files:</source>
-        <translation>Neseno failu skaits:</translation>
+        <translation>Neseno datņu skaits:</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="496"/>
         <source>Open recent files separately</source>
-        <translation>Nesenos failus atvērt atsevišķi</translation>
+        <translation>Nesenās datnes atvērt atsevišķi</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="503"/>
@@ -1845,7 +1845,7 @@ nosaukumu, kas beidzas ar „.aff”.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="530"/>
         <source>Shortcuts</source>
-        <translation>Īsinājumtaustiņi</translation>
+        <translation>Saīsnes</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="549"/>
@@ -1855,7 +1855,7 @@ nosaukumu, kas beidzas ar „.aff”.</translation>
     <message>
         <location filename="../../prefDialog.ui" line="554"/>
         <source>Shortcut</source>
-        <translation>Īsinājumtaustiņš</translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../../prefDialog.ui" line="562"/>
@@ -1866,12 +1866,12 @@ nosaukumu, kas beidzas ar „.aff”.</translation>
         <location filename="../../pref.cpp" line="346"/>
         <location filename="../../pref.cpp" line="526"/>
         <source>Warning: Ambiguous shortcut detected!</source>
-        <translation>Brīdinājums: atrasts neviennozīmīgs īsinājumtaustiņš!</translation>
+        <translation>Brīdinājums: atrasta neviennozīmīga saīsne!</translation>
     </message>
     <message>
         <location filename="../../pref.cpp" line="509"/>
         <source>The typed shortcut was reserved.</source>
-        <translation>Ievadītais īsinājumtaustiņš ir rezervēts.</translation>
+        <translation>Ievadītā saīsne ir rezervēta.</translation>
     </message>
     <message>
         <location filename="../../pref.cpp" line="624"/>
@@ -1881,7 +1881,7 @@ nosaukumu, kas beidzas ar „.aff”.</translation>
     <message>
         <location filename="../../pref.cpp" line="655"/>
         <source>Hunspell Dictionary Files</source>
-        <translation>Hunspell vārdnīcu faili</translation>
+        <translation>Hunspell vārdnīcu datnes</translation>
     </message>
 </context>
 <context>
