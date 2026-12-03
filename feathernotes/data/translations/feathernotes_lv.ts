@@ -1526,7 +1526,7 @@ Vai vēlaties to aizstāt?
     <message>
         <location filename="../../fn.cpp" line="6676"/>
         <source>The Hunspell dictionary is not accompanied by an affix file.</source>
-        <translation>Hunspell vārdnīcai nav pievienota piedēkļu (affix) datnes.</translation>
+        <translation>Hunspell vārdnīcai nav pievienota piedēkļu (affix) datne.</translation>
     </message>
     <message>
         <location filename="../../fn.cpp" line="6694"/>
