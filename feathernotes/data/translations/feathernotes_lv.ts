@@ -315,12 +315,12 @@
     <message>
         <location filename="../../fn.ui" line="632"/>
         <source>&amp;Italic</source>
-        <translation>&amp;Kursīvs</translation>
+        <translation>Slīp&amp;raksts</translation>
     </message>
     <message>
         <location filename="../../fn.ui" line="635"/>
         <source>Italic</source>
-        <translation>Kursīvs</translation>
+        <translation>Slīpraksts</translation>
     </message>
     <message>
         <location filename="../../fn.ui" line="638"/>
